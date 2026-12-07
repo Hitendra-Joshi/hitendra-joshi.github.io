@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Hitendra Raj Joshi.">
+  <title>Hitendra Raj Joshi | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+      <a class="button download-button" href="assets/hitendra-resume.pdf" download="hitendra-resume.pdf">Download Resume</a>
+    </div>
+  </header>
+
+  <main class="page-content contact-page">
+    <div class="page-heading">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Contact</h1>
+      <p>I welcome opportunities to discuss environmental and hydrogeology work.</p>
+    </div>
+    <div class="contact-grid">
+      <section class="contact-details" aria-label="Contact details">
+        <h2>Hitendra Raj Joshi</h2>
+        <p><a href="mailto:hitendra_joshi@hotmail.com">hitendra_joshi@hotmail.com</a></p>
+        <p><a href="https://www.linkedin.com/in/hitendra-raj-joshi-8552723a/" class="popup-link">Connect on LinkedIn</a></p>
+      </section>
+      <form id="contact-form" class="contact-form">
+        <label for="contact-method">Email or phone</label>
+        <input id="contact-method" name="contact-method" type="text" placeholder="Add your email or phone number" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Write your message here" required></textarea>
+        <button class="button" type="submit">Send Message</button>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer>© <span id="year"></span> Hitendra Raj Joshi</footer>
+  <script src="script.js"></script>
+</body>
+</html>
